@@ -18,14 +18,16 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-gray-50 dark:bg-gray-800">
+    <section id="contact" className="py-32 bg-gray-50 dark:bg-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
-            联系我
+        <div className="mb-20">
+          <p className="text-sm uppercase tracking-wider text-gray-500 dark:text-gray-500 mb-4">联系方式</p>
+          <h2 className="text-5xl md:text-7xl font-bold text-gray-900 dark:text-white mb-6">
+            让我们一起<br/>
+            <span className="text-gray-400 dark:text-gray-600">创造价值</span>
           </h2>
-          <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            有项目需求或合作意向？欢迎随时联系我
+          <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl">
+            有项目想法或合作意向？随时欢迎与我交流
           </p>
         </div>
 

@@ -7,25 +7,25 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="fixed w-full bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm z-50 shadow-sm">
+    <nav className="fixed w-full bg-white/80 dark:bg-gray-950/80 backdrop-blur-md z-50 border-b border-gray-200/50 dark:border-gray-800/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between h-16 items-center">
-          <Link href="/" className="text-2xl font-bold text-gray-900 dark:text-white">
-            我的作品集
+        <div className="flex justify-between h-20 items-center">
+          <Link href="/" className="text-xl font-bold text-gray-900 dark:text-white tracking-tight">
+            Portfolio
           </Link>
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex space-x-8">
-            <Link href="#about" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition">
-              关于我
+          <div className="hidden md:flex items-center space-x-12">
+            <Link href="#about" className="text-sm text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition font-medium">
+              关于
             </Link>
-            <Link href="#projects" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition">
-              项目展示
+            <Link href="#services" className="text-sm text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition font-medium">
+              服务
             </Link>
-            <Link href="#services" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition">
-              服务内容
+            <Link href="#projects" className="text-sm text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition font-medium">
+              作品
             </Link>
-            <Link href="#contact" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition">
+            <Link href="#contact" className="px-6 py-2.5 bg-gray-900 dark:bg-white text-white dark:text-gray-900 rounded-full hover:scale-105 transition-transform text-sm font-medium">
               联系我
             </Link>
           </div>
@@ -33,7 +33,7 @@ export default function Navbar() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden text-gray-700 dark:text-gray-300"
+            className="md:hidden text-gray-700 dark:text-gray-300 p-2"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               {isOpen ? (
@@ -47,17 +47,33 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         {isOpen && (
-          <div className="md:hidden pb-4">
-            <Link href="#about" className="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">
-              关于我
+          <div className="md:hidden pb-6 space-y-4">
+            <Link
+              href="#about"
+              className="block py-2 text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white font-medium"
+              onClick={() => setIsOpen(false)}
+            >
+              关于
             </Link>
-            <Link href="#projects" className="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">
-              项目展示
+            <Link
+              href="#services"
+              className="block py-2 text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white font-medium"
+              onClick={() => setIsOpen(false)}
+            >
+              服务
             </Link>
-            <Link href="#services" className="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">
-              服务内容
+            <Link
+              href="#projects"
+              className="block py-2 text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white font-medium"
+              onClick={() => setIsOpen(false)}
+            >
+              作品
             </Link>
-            <Link href="#contact" className="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400">
+            <Link
+              href="#contact"
+              className="block py-2 text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white font-medium"
+              onClick={() => setIsOpen(false)}
+            >
               联系我
             </Link>
           </div>
